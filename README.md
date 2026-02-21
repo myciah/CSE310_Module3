@@ -16,7 +16,6 @@ The programming language used in this project is Erlang. The standard Erlang lib
 
 # Useful Websites
 
-{Make a list of websites that you found helpful in this project}
 * [Tutorialspoint](https://www.tutorialspoint.com/erlang/index.htm)
 * [Erlang](https://www.erlang.org/faq/introduction.html)
 
@@ -32,7 +31,6 @@ However, I reviewed, tested, and modified all code myself to ensure I understood
 
 # Future Work
 
-{Make a list of things that you need to fix, improve, and add in the future.}
 * Add a simple user input loop to allow users to choose which functions to run.
 * Expand the concurrency example to include multiple worker processes and more complex message passing patterns.
 * Refactor parts of the code to improve organization as the project grows.
