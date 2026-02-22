@@ -6,7 +6,7 @@ The software I wrote is a small functional programming “playground” built in
 
 My purpose for writing this software was to gain hands-on experience with Erlang’s syntax and functional programming style. Instead of following a single tutorial project, I built a collection of small experiments to understand how recursion replaces loops, how immutable data structures are manipulated, and how Erlang handles concurrency using lightweight processes and message passing.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/pNm4w1QMmWY)
 
 # Development Environment
 
